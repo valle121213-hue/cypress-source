@@ -4,7 +4,10 @@
   "description": "first tests with Cypress",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "desktop:headed": "cypress run --config-file cypress.json --browser chrome --headed",
+    "desktop:headless": "cypress run --config-file cypress.json --browser chrome --headless",
+    "mobile:headed": "cypress run --config-file cypress.mobile.json --browser electron --headed",
+    "mobile:headless": "cypress run --config-file cypress.mobile.json --browser electron --headless"
   },
   "author": "OM",
   "license": "ISC",
